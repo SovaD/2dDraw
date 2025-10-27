@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/toolbar"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="8dp">
+
+            <Button android:id="@+id/btnLine"          android:text="Линия"               android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnCurve"         android:text="Кривая"              android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnCircle"        android:text="Круг"                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnOval"          android:text="Овал"                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnSquare"        android:text="Квадрат"             android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnRect"          android:text="Прямоуг."            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnTriangle"      android:text="Треуг."              android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnTrapezoid"     android:text="Трапеция"            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnParallelogram" android:text="Параллелограмм"      android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnCat"           android:text="Кошка"               android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnDog"           android:text="Собака"              android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnHouse"         android:text="Дом"                 android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnClear"         android:text="Очистить"            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <com.example.a2ddraw.DrawingView
+        android:id="@+id/drawingView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>
